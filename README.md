@@ -4,7 +4,7 @@ Pupperfield is a front end application for people to search, view, filter, and m
 
 ## Getting Started
 
-1. If you have `nvm` installed (recommended), run `nvm install` followed by `nvm use` inside the repo to install Node.js v24.
+1. If you have `nvm` installed (recommended), run `nvm install` followed by `nvm use` inside the repo to install Node.js v26.
 2. Execute `npm i` and `npm run dev`. Afterward, follow the instructions in the shell to start the application.
 
 ### Testing
